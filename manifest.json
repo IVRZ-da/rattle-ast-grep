@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "name": "rattle",
+  "description": "Rattle (.rt) — Rust-like dependently-typed research language with requires/ensures contracts",
+  "version": "0.1.0",
+  "grammar_version": "0.1.6",
+  "extensions": ["rt"],
+  "expando_char": "_",
+  "library": "rattle.so",
+  "library_sha256": "be68a67e392c1ec68ac516803300040a1850f51715d96ab84eeec6a019537f09",
+  "config": "sgconfig.yml"
+}

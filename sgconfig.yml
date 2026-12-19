@@ -1,0 +1,10 @@
+# ast-grep configuration for the Rattle language pack.
+# libraryPath is resolved relative to this file; expandoChar replaces $ in
+# patterns so metavariables parse in the Rust-like grammar.
+ruleDirs: []
+customLanguages:
+  rattle:
+    libraryPath: rattle.so
+    languageSymbol: tree_sitter_rattle
+    extensions: [rt]
+    expandoChar: "_"
