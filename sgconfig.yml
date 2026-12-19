@@ -7,4 +7,4 @@ customLanguages:
     libraryPath: rattle.so
     languageSymbol: tree_sitter_rattle
     extensions: [rt]
-    expandoChar: "_"
+    expandoChar: "µ"
