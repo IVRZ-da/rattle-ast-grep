@@ -1,0 +1,4 @@
+grammar_version=0.1.6
+grammar_commit=3ca2061cbe82
+sha256=be68a67e392c1ec68ac516803300040a1850f51715d96ab84eeec6a019537f09
+flags=cc=gcc -shared -fPIC -O2 -std=c11
