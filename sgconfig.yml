@@ -1,7 +1,8 @@
 # ast-grep configuration for the Rattle language pack.
 # libraryPath is resolved relative to this file; expandoChar replaces $ in
 # patterns so metavariables parse in the Rust-like grammar.
-ruleDirs: []
+ruleDirs:
+  - rules
 customLanguages:
   rattle:
     libraryPath: rattle.so

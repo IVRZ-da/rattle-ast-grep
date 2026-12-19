@@ -8,5 +8,6 @@
   "expando_char": "µ",
   "library": "rattle.so",
   "library_sha256": "be68a67e392c1ec68ac516803300040a1850f51715d96ab84eeec6a019537f09",
-  "config": "sgconfig.yml"
+  "config": "sgconfig.yml",
+  "rules_dir": "rules"
 }

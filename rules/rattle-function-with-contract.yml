@@ -1,0 +1,9 @@
+id: rattle-function-with-contract
+language: rattle
+severity: info
+message: function has contract clauses
+rule:
+  all:
+    - kind: function_item
+    - has:
+        kind: clause_list

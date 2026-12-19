@@ -1,0 +1,6 @@
+id: rattle-prove-block
+language: rattle
+severity: info
+message: prove! block present
+rule:
+  kind: prove_expression

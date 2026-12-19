@@ -1,0 +1,10 @@
+id: rattle-function-without-contract
+language: rattle
+severity: info
+message: function has no contract clause (requires/ensures/ghost)
+rule:
+  all:
+    - kind: function_item
+    - not:
+        has:
+          kind: clause_list

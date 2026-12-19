@@ -1,0 +1,7 @@
+id: rattle-ghost-clause
+language: rattle
+severity: info
+message: ghost contract clause present
+rule:
+  kind: contract_clause
+  regex: "^ghost\\b"
