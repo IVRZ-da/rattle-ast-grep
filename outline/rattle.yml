@@ -1,0 +1,79 @@
+id: rattle-function
+language: rattle
+role: item
+symbolType: function
+rule:
+  all:
+    - kind: function_item
+    - has:
+        field: name
+        pattern: $NAME
+name: $NAME
+isExported:
+  has:
+    kind: visibility_modifier
+    regex: '^pub\b'
+---
+id: rattle-struct
+language: rattle
+role: item
+symbolType: struct
+rule:
+  all:
+    - kind: struct_item
+    - has:
+        field: name
+        pattern: $NAME
+name: $NAME
+isExported:
+  has:
+    kind: visibility_modifier
+    regex: '^pub\b'
+---
+id: rattle-enum
+language: rattle
+role: item
+symbolType: enum
+rule:
+  all:
+    - kind: enum_item
+    - has:
+        field: name
+        pattern: $NAME
+name: $NAME
+isExported:
+  has:
+    kind: visibility_modifier
+    regex: '^pub\b'
+---
+id: rattle-trait
+language: rattle
+role: item
+symbolType: interface
+rule:
+  all:
+    - kind: trait_item
+    - has:
+        field: name
+        pattern: $NAME
+name: $NAME
+isExported:
+  has:
+    kind: visibility_modifier
+    regex: '^pub\b'
+---
+id: rattle-module
+language: rattle
+role: item
+symbolType: module
+rule:
+  all:
+    - kind: mod_item
+    - has:
+        field: name
+        pattern: $NAME
+name: $NAME
+isExported:
+  has:
+    kind: visibility_modifier
+    regex: '^pub\b'

@@ -9,3 +9,4 @@ customLanguages:
     languageSymbol: tree_sitter_rattle
     extensions: [rt]
     expandoChar: "µ"
+    outlineRules: outline/rattle.yml
