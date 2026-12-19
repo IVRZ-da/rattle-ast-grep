@@ -62,6 +62,10 @@ def test_build_is_reproducible(tmp_path) -> None:
     )
     assert result.returncode == 0, result.stderr
     assert (tmp_path / "rattle.so").is_file()
-    assert _parse_stamp(tmp_path / "rattle.so.version") == _parse_stamp(
-        REPO_ROOT / "rattle.so.version"
-    )
+    fresh = _parse_stamp(tmp_path / "rattle.so.version")
+    shipped = _parse_stamp(REPO_ROOT / "rattle.so.version")
+    # Ein paralleler Edit (z.B. README) im Grammar-Checkout markiert den Stamp
+    # als "+dirty"; entscheidend sind derselbe Commit, Flags und Binary-sha.
+    fresh["grammar_commit"] = fresh["grammar_commit"].removesuffix("+dirty")
+    shipped["grammar_commit"] = shipped["grammar_commit"].removesuffix("+dirty")
+    assert fresh == shipped

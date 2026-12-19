@@ -18,7 +18,9 @@ the generic consumer logic lives in
     rattle.so            compiled tree-sitter shared library
     rattle.so.version    build stamp (grammar version, commit, sha256, flags)
     rules/               ast-grep YAML rules for Rattle
+                         (function with/without contract, prove, ghost)
     outline/             outline rules (ast-grep >= 0.51.3)
+    references/          spike notes (AnTT injection NO-GO, regex fallback)
     scripts/build.sh     builds rattle.so from tree-sitter-rattle
     scripts/install-local.sh  installs the pack to
                          ~/.local/share/code-intel/ast-grep-languages/rattle
@@ -32,6 +34,17 @@ Copies the pack files (no symlinks) to
 `~/.local/share/code-intel/ast-grep-languages/rattle/` and installs the launcher
 `~/.local/bin/rattle-ast-grep`. code_intel discovers the manifest from that
 directory; `CODE_INTEL_AST_GREP_LANGUAGE_DIRS` overrides the search path.
+
+## Usage
+
+    # rule pack (contracts/prove/ghost) and outline rules via project config
+    ast-grep scan -c sgconfig.yml --custom-languages allow path/to/file.rt
+    ast-grep outline -c sgconfig.yml --custom-languages allow path/to/file.rt
+
+## Release artifacts
+
+`rattle.so` and its build stamp `rattle.so.version` are attached to every
+GitHub release; `manifest.json` carries the matching `library_sha256`.
 
 ## CLI requirements
 
